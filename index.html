@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gdS learning amir</title>
+    <script src="scripte.js"></script>
+    <style>
+        body{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-image: url("imgs/backGrounF.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-color: #f10000;
+            background-repeat: no-repeat;
+            color: rgb(255, 255, 255);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            
+        }
+        header{
+            background-color: black;
+            color: aliceblue;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        header h1{
+            font-size: 70px;
+            margin-bottom: 10px;
+        }
+        header h1 span{
+            color: rgb(0, 152, 241);
+        }
+        header ul{
+            justify-content: center;
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 1px 0;
+        }
+        header ul li{
+            margin-right: 30px;
+            font-size: 23px;
+        }
+        header ul li a{
+            color: aliceblue;
+            text-decoration: none;
+        }
+        header UL LI a:hover{
+            color: rgb(0, 152, 241);
+            transition: color 0.3s ease;
+        }
+        header p{
+            font-size: 21px;
+            margin-top: 10px;
+            color: rgb(0, 152, 241);
+        }
+        main{
+            padding: 20px;
+        }
+        .descGd{
+            border-color: #ffffff;
+            border-style: solid;
+            border-width: 2px;
+            background-color: rgba(0, 0, 0, 0.784);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .descGd h2{
+            font-size: 40px;
+            color: rgb(0, 152, 241);
+        }
+      .descGd p{
+        color: rgb(255, 255, 255);
+        font-size: 22px;
+        margin: 10px 0;
+        padding: 0 10px 0;
+        line-height: 1.5;
+        text-align:center;
+      }
+      .descGd:hover{
+        background-color: rgba(0, 0, 0, 0.784);
+        box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+        transition: background-color 0.3s ease;
+        transform: scale(1.02);
+        transition: transform 0.3s ease;
+      }
+      .descGd img{
+        width: 400px;
+        border: #fff 2px solid;
+        border-radius: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        margin-top: 20px;
+      }
+        .descGd img:hover{
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+        .bg-lessons{
+            background-color: rgba(7, 27, 39, 0.664);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            border-color: #ffffff;
+            border-style: solid;
+            border-width: 2px;
+            margin-top: 20px;
+        }
+        .bg-lessons h2{
+            font-size: 40px;
+            color: rgb(0, 152, 241);
+        }
+        .bg-lessons p{
+            color: rgb(255, 255, 255);
+            font-size: 22px;
+            margin: 10px 0;
+            padding: 0 10px 0;
+            line-height: 1.5;
+            text-align:center;
+        }
+        .lesson1, .lesson2, .lesson3, .lesson4, .lesson5, .lesson6, .lesson7, .lesson8, .lesson9{
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 0 20px #ff000055;
+            display: inline-block;
+            border-color: #ffffff;
+            border-style: solid;
+            border-width: 2px;
+            margin-right: 20px;
+            text-align: center;
+        }
+        .lesson1 h3, .lesson2 h3, .lesson3 h3, .lesson4 h3, .lesson5 h3, .lesson6 h3, .lesson7 h3, .lesson8 h3, .lesson9 h3{
+            font-size: 30px;
+            color: rgb(0, 152, 241);
+            margin-bottom: 10px;
+        }
+        .lesson1 iframe, .lesson2 iframe, .lesson3 iframe, .lesson4 iframe, .lesson5 iframe, .lesson6 iframe, .lesson7 iframe, .lesson8 iframe, .lesson9 iframe{
+            width: 560px;
+            height: 315px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease
+
+        }
+        .lesson1 iframe:hover, .lesson2 iframe:hover, .lesson3 iframe:hover, .lesson4 iframe:hover, .lesson5 iframe:hover, .lesson6 iframe:hover, .lesson7 iframe:hover, .lesson8 iframe:hover, .lesson9 iframe:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .lesson1 p, .lesson2 p, .lesson3 p, .lesson4 p, .lesson5 p, .lesson6 p, .lesson7 p, .lesson8 p, .lesson9 p{
+            color: rgb(255, 255, 255);
+            font-size: 18px;
+            margin-top: 10px;
+            padding: à 10px;
+            line-height: 1.5;
+            align-items: center;
+            max-width: 600px;
+        }
+        .doniation{
+            border-color: #ffffff;
+            border-style: solid;
+            border-width: 2px;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-top: 20px;
+        }
+        .doniation h2{
+            font-size: 40px;
+            color: rgb(0, 152, 241);
+        }
+        .doniation p{
+            color: rgb(255, 255, 255);
+            font-size: 22px;
+            margin: 10px 0;
+            padding: 0 10px 0;
+            line-height: 1.5;
+        }
+        .doniation button{
+            background-color: rgb(0, 152, 241) ;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .doniation button a{
+            color: white;
+            text-decoration: none;
+        }
+        .doniation button:hover{
+            background-color: rgb(0, 120, 200);
+            transition: background-color 0.3s ease;
+        }
+        footer{
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #fff;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }   
+        footer p{
+            margin: 0;
+            font-size: 16px;
+        }
+        .upload-section{
+            border: #fff solid 2px;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-top: 20px;
+        }
+        .upload-section h2{
+            font-size: 30px;
+            color: rgb(0, 152, 241);
+        }
+        .upload-section h3{
+            font-size: 26px;
+            color: rgb(241, 0, 0);
+            margin-bottom: 10px;
+        }
+        .upload-section ol{
+            list-style: circle inside none;
+            padding: 0;
+            text-align: center;
+            margin: 0 auto;
+            max-width: 600px;
+        }
+        .upload-section ol li{
+            margin: 10px 0;
+            font-size: 18px;
+            color: rgb(255, 255, 255);
+
+        }
+        .upload-section .email{
+            color: rgb(0, 152, 241);
+            font-size: 20px;
+            margin-top: 10px;
+        }
+        .upload-section .email:hover{
+            color: rgb(0, 85, 142);
+            transition: color 0.3s ease;
+        }
+        .upload-section form{
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .upload-section input[type="file"]{
+            padding: 10px;
+            border: 1px solid #ffffff;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .upload-section button{
+            background-color: rgb(0, 152, 241);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .upload-section button:hover{
+            background-color: rgb(0, 120, 200);
+            transition: background-color 0.3s ease;
+        }
+        .small-projects{
+            border-color: #ffffff;
+            border-style: solid;
+            border-width: 2px;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-top: 20px;
+        }
+        .small-projects h2{
+            text-align: center;
+            font-size: 40px;
+            color: rgb(1, 85, 134);
+        }
+        .small-projects p{
+            text-align: center;
+            color: rgb(255, 255, 255);
+            font-size: 22px;
+            margin: 10px 0;
+            padding: 0 10px 0;
+            line-height: 1.5;
+        }
+        .small-projects ul{
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin: 0 auto;
+            max-width: 600px;
+        }
+        .small-projects ul li{
+            margin: 10px 0;
+            font-size: 18px;
+            color: rgb(255, 255, 255);
+        }
+        .small-projects h1{
+            text-align: center;
+            font-size: 70px;
+            color: rgb(0, 152, 241);
+            margin-bottom: 20px;
+        }
+
+
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>Gd scripte <span>with</span>M-rx</h1>
+        <ul>
+            <li><a href="#">رائيسي</a></li>
+            <li><a href="#descGd">تعريف اللغة</a></li>
+            <li><a href="#lessons">دروس للمبتدئين</a></li>
+            <li><a href="#"> مشاريع تطبيقيه</a></li>
+            <li><a href="#doniation"> تبرع لمبرمج الموفع</a></li>
+        </ul>
+       <p>مرحبا بكم</p> 
+    </header>
+    <main>
+        <section class="descGd" id="descGd">
+            <h2>مقدمة</h2>
+            <p>لغة GDScript هي لغة برمجة مخصصة ومصممة خصيصًا للعمل مع محرك الألعاب Godot. تتميز هذه اللغة بكونها سهلة التعلم وبسيطة، خاصة للمبتدئين، لكنها قوية بما يكفي لدعم تطوير ألعاب ثنائية وثلاثية الأبعاد بكفاءة.
+
+                تشبه GDScript إلى حد كبير لغة Python من حيث التركيب (syntax)، مما يجعلها مألوفة وسهلة الاستخدام لمن يعرفون Python أو يريدون بدء التعلم بسرعة. الهدف الأساسي من GDScript هو تمكين المطورين من كتابة سكربتات تحكم في سلوك اللعبة وعناصرها بشكل مباشر داخل محرك Godot.
+
+                تتيح لك GDScript التحكم الكامل بالعناصر (Nodes) في اللعبة، من تحريك الشخصيات إلى التعامل مع الفيزياء، المدخلات، والتأثيرات البصرية، مما يجعلها أداة مهمة وأساسية في عملية تطوير الألعاب على منصة Godot.
+
+            </p>
+
+            <img src="imgs/5b1f4fb2f023a968578982.png" alt="gdScripte" srcset="">
+        </section>
+        <section class="bg-lessons" id="lessons">
+            <h2>دروس للمبتدئين</h2>
+            <p>في هذا القسم، ستجد مجموعة من الدروس التي تساعدك على البدء في تعلم gdS. هذه الدروس مصممة للمبتدئين وتغطي الأساسيات بشكل شامل.</p>
+            <p>كل درس يتضمن أمثلة عملية وتمارين لتطبيق ما تعلمته. يمكنك البدء من الدرس الأول والتقدم تدريجياً حسب مستواك.</p>
+                    <div class="lesson1">
+                        <h3>المقدمة</h3>
+                                        <!-- ضع هذا الكود مكان وسم <video> الحالي -->
+                        <iframe  src="https://www.youtube.com/embed/WaLdxWeqiqU?si=E-oZnVL9AAufUOmV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      
+                         <p>فيديو تمهيدي لشرح لغة GDScript المُستخدمة في محرك الألعاب Godot، تمّ طرحه كأوّل فيديو ضمن سلسلة تعليمية مخصّصة للمبرمجين الناطقين بالعربية. يحتوي العرض التعريفي على أهداف الدورة، الجمهور المستهدف، وما هو المتوقّع في الدروس القادمة من حيث المحتوى. وفي ختام الفيديو، يتمّ تشجيع المشاهدين على التفاعل لدعم ومتابعة السلسلة.</p>
+                        
+
+                    </div>
+                    <div class="lesson2">
+                        <h3> كيف تتم ترجمة الكود</h3>
+                        <iframe  src="https://www.youtube.com/embed/oXNbSzSZ_9s?si=BF9HViCHkFBmYpwu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <details>
+                        <summary>عرض المزيد</summary>
+                        <p>فيديو تعليمي يتناول عملية ترجمة وقراءة كود GDScript في محرك الألعاب Godot. يأتي هذا الفيديو كالفيديو الثاني ضمن سلسلة تعليمية باللغة العربية تستهدف مبرمجي الألعاب الناطقين بالعربية
+                        youtube.com
+                        . يقدّم شرحًا مفصلًا لكيفية تعامل المحرك مع سكربتات GDScript بدءًا من الكتابة وحتى التنفيذ داخل بيئة Godot.
+
+                        في نهاية الفيديو، يتم توجيه الشكر للمشاهدين وتشجيعهم على دعم السلسلة عبر التفاعل من خلال اللايك والتعليقات والمشاركة</p>
+                        </details>
+                    </div>
+                    <div class="lesson3">
+                        <h3>المتغيرات/ variabeles</h3>
+                    <iframe  src="https://www.youtube.com/embed/qDoi6OjErcg?si=parxAqoPaiMopMJC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                       <details>
+                        <summary>عرض المزيد</summary>
+                        <p>فيديو تعليمي باللغة العربية يشرح مفهوم المتغيّرات (Variables) في لغة GDScript، وهي لغة البرمجة المستخدمة ضمن محرك الألعاب Godot. يُعد هذا الفيديو الجزء الثالث من سلسلة تعليمية متتالية موجهة للمبتدئين الناطقين بالعربية في تطوير الألعاب باستخدام محرك Godot 
+                            youtube.com
+                            +8
+                            youtube.com
+                            +8
+                            reddit.com
+                            +8
+                            .
+
+                            يتناول الفيديو:
+
+                            تعريف المتغيّرات وأهميتها في تخزين القيم داخل السكربت.
+
+                            أنواع البيانات المدعومة في GDScript مثل الأعداد، النصوص، القوائم، والمتحوّلات البوليانية.
+
+                            أمثلة عملية إلى كيفية الإعلان عن متغيّرات في Godot Script.
+
+                            استخدام var و const لكتابة سكربتات نظيفة وسهلة التعديل.
+
+                            </p>
+                        </details>
+                    </div>
+                    <div class="lesson4">
+                        <h3> العبارات الشرطية و المعاملات المنطقية</h3>
+                    <iframe  src="https://www.youtube.com/embed/J7dqb6GKr9Y?si=lmkgGOqlAOlY2nxK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      <details>
+                        <summary>عرض المزيد</summary>
+                        <p>فيديو تعليمي مقدم باللغة العربية يقدّم الدرس [ضع المحور أو عنوان الدرس المختصر] باستخدام لغة البرمجة GDScript ضمن محرك الألعاب Godot. 🟢 يُعد هذا الفيديو جزءًا من سلسلة تعليمية متسلسلة مخصصة للمبتدئين الناطقين بالعربية في مجال تطوير الألعاب بالجودو 
+                            youtube.com
+                            +4
+                            yeschat.ai
+                            +4
+                            godotarabic.wordpress.com
+                            +4
+                            .
+
+                            يتضمّن الفيديو شرحًا عمليًّا مبسّطًا، بحيث يساعد المتعلّمين على فهم [اذكر النقاط الرئيسية حول الموضوع: مثل المتغيرات، الجمل الشرطية، الحلقات، التعامل مع الواجهة، الحركة، التصادم، إلخ] داخل بيئة Godot. كما يستعرض أمثلة تطبيقية توضيحية ومدعّمة بالمفاهيم الأساسية.
+
+                            وفي ختام الفيديو، يوجّه مقدم الدورة عبارات شكر للمشاهدين، ويحثّ الجمهور على دعم ومتابعة السلسلة عبر التفاعل بالإعجاب والتعليقات والمشاركة 
+                            youtube.co</p>
+                        </details>
+                    </div>
+                     <div class="lesson5">
+                        <h3>الحلاقات التكرارية</h3>
+                    <iframe  src="https://www.youtube.com/embed/e5ReIlQYiV8?si=WjJxeRUof4HVzmLm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                     
+                       <details>
+                        <summary>عرض المزيد</summary>
+                        <p>فيديو تعليمي باللغة العربية يشرح مفهوم الحلقات التكرارية (Loops) في لغة GDScript ضمن محرك الألعاب Godot. يُعد الفيديو الخامس في سلسلة تعليمية موجهة للمبتدئين العرب لتعلّم البرمجة ضمن بيئة Godot 
+                            reddit.com
+                            +3
+                            youtube.com
+                            +3
+                            youtube.com
+                            +3
+                            .
+
+                            يتناول الفيديو مواضيع مهمة من ضمنها:
+
+                            استخدام حلقة for لتكرار تنفيذ مجموعة من التعليمات بعدد محدد من المرات.
+
+                            استخدام حلقة while لتنفيذ التكرار بناءً على شرط منطقي.
+
+                            شرح السينتاكس الخاص بكل نوع من الحلقات، مع توضيح استخداماتهما المختلفة داخل السكربت.
+
+                            أمثلة عملية لكتابة سكربتات تكرارية بسيطة داخل Godot، مما يساعد على التفاعل الديناميكي ضمن اللعبة.
+
+                            وفي نهاية الفيديو، يقدم مقدم الدورة تعابير شكر للمشاهدين ويحثّهم على دعم ومتابعة السلسلة عبر الإعجاب والتعليق والمشاركة 
+                            m.youtube.com
+                            .</p>
+                        </details>
+                    </div>
+                    <div class="lesson6">
+                        <h3> الفنكشنز -الوظائف </h3>
+                        <iframe  src="https://www.youtube.com/embed/SmgEHHxZPBc?si=rM1t8t2mwWXd3UbN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <details>
+                        <summary>عرض المزيد</summary>
+                        <p>هذا الفيديو التعليمي باللغة العربية يوضح كيفية استخدام الفنكشنز (Functions) في GDScript ضمن محرك الألعاب Godot، كجزء سادس من سلسلة تعليمية موجهة للمبتدئين الناطقين بالعربية 
+                            youtube.com
+                            +10
+                            youtube.com
+                            +10
+                            youtube.com
+                            +10
+                            youtube.com
+                            +1
+                            youtube.com
+                            +1
+                            .
+
+                            يستعرض الفيديو الموضوعات التالية:
+
+                            تعريف Funktions في GDScript وطريقة كتابتها باستخدام كلمة func.
+
+                            كيفية تمرير معاملات (Parameters) للفنكشن بما يسمح بالتخصيص الديناميكي في التنفيذ.
+
+                            كيفية إرجاع قيم (Return values) من الفنكشن للتعامل مع نتائج التنفيذ داخل السكربت.
+
+                            وفي نهاية الفيديو، يوجّه مقدم الدورة رسالة شكر للمشاهدين، ويحثّهم على دعم السلسلة من خلال التفاعل بالإعجاب، والتعليق، والمشاركة 
+                            docs.godotengine.org
+                            docs.godotengine.org
+                            +1
+                            youtube.com
+                            +1</p>
+                        </details>
+                    </div>
+                    <div class="lesson7">
+                        <h3>الأرقام العشوائية</h3>
+                        <iframe  src="https://www.youtube.com/embed/31RlU8TQZ7Q?si=nMsAPOK5fnxFrsDR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                           <details>
+                        <summary>عرض المزيد</summary>
+                        <p>فيديو تعليمي باللغة العربية يشرح كيفية استخدام دوال randi() و randf() للحصول على أرقام عشوائية في محرك الألعاب Godot باستخدام لغة البرمجة GDScript. يُعد هذا الفيديو السابع في سلسلة تعليمية موجهة للمبتدئين الناطقين بالعربية لتعلّم البرمجة ضمن بيئة Godot.
+
+
+                            يتناول الفيديو المواضيع التالية:
+
+                            استخدام دالة randi() للحصول على أرقام صحيحة عشوائية.
+
+                            استخدام دالة randf() للحصول على أرقام عشرية عشوائية.
+
+                            أمثلة عملية لتوليد أرقام عشوائية ضمن نطاق محدد.
+
+                            توضيح كيفية استخدام الأرقام العشوائية في تطوير الألعاب، مثل توليد مواقع عشوائية للأعداء أو العناصر داخل اللعبة.
+
+                            في نهاية الفيديو، يُشجّع المشاهدون على التفاعل من خلال الإعجاب بالفيديو، التعليق، والمشاركة لدعم السلسلة ومتابعة الدروس القادمة.</p>
+                        </details>
+                    </div>
+                    <div class="lesson8">
+                        <h3>المصفوفات</h3>
+                        <iframe  src="https://www.youtube.com/embed/gEkUDHwb-H8?si=YVhMATIODH0K0l60" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                           <details>
+                        <summary>عرض المزيد</summary>
+                        <p>فيديو تعليمي باللغة العربية يشرح كيفية استخدام الجمل الشرطية (Conditionals) في GDScript ضمن محرك الألعاب Godot. يُعد هذا الفيديو الثامن في سلسلة تعليمية موجهة للمبتدئين الناطقين بالعربية لتعلّم البرمجة ضمن بيئة Godot.
+
+                            يتناول الفيديو المواضيع التالية:
+
+                            استخدام جملة if لتنفيذ كود بناءً على تحقق شرط معين.
+
+                            استخدام جمل elif و else لتغطية حالات متعددة.
+
+                            أمثلة عملية توضح كيفية تطبيق الجمل الشرطية في سكربتات Godot.
+
+                            في نهاية الفيديو، يُشجّع المشاهدون على التفاعل من خلال الإعجاب بالفيديو، التعليق، والمشاركة لدعم السلسلة ومتابعة الدروس القادمة.</p>
+                        </details>
+                    </div>
+                    <div class="lesson9">
+                        <h3>لمتغيرات للمتقدمين </h3>
+                        <iframe src="https://www.youtube.com/embed/VTDiHUeVFks?si=X68Ha1mvXBZFEvCT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                           <details>
+                        <summary>عرض المزيد</summary>
+                        <p>فيديو تعليمي باللغة العربية موجه للمبرمجين المتقدمين يشرح بشكل مفصل ومتقدم مفهوم المتغيرات في لغة GDScript ضمن محرك الألعاب Godot. في هذا الدرس التاسع من سلسلة تعليمية، يتعمق الفيديو في استخدام أنواع متقدمة من المتغيرات، الطرق الفعالة لإدارتها، والتقنيات التي تساهم في كتابة كود نظيف ومرن.
+
+                            يتضمن الفيديو شرحًا لأساليب:
+
+                            التعامل مع المتغيرات المعقدة والمتعددة الأنواع.
+
+                            استخدام المتغيرات في تحسين أداء السكربتات.
+
+                            نصائح للمبرمجين لتجنب الأخطاء الشائعة في التعامل مع المتغيرات.
+
+                            <p>في نهاية الفيديو، يتم تشجيع المشاهدين على دعم السلسلة من خلال الإعجاب، التعليق، والمشاركة.</p>
+                        </details>
+                    </div>
+        </section>
+        <section class="doniation" id="doniation">
+            <h2>تبرع لمبرمج الموفع</h2>
+            <p>إذا كنت ترغب في دعم تطوير هذا الموقع ومشاريع gdS، يمكنك التبرع عبر الرابط أدناه. كل تبرع يساعد في تحسين المحتوى وتوفير موارد أفضل للمستخدمين.</p>
+            <button><a href="https://www.paypal.com/donate/?hosted_button_id=YOUR_BUTTON_ID";">تبرع الآن</a></button>
+        </section>
+        <section class="small-projects">
+             <h1>مشاريع تطبيقية لتعلم GDScript</h1>
+  <ul>
+    <li>
+      <h2>1. لعبة "احزر الرقم"</h2>
+      <p>اختيار رقم عشوائي بين 1 و 100، ويطلب من اللاعب تخمين الرقم مع تلميحات أعلى أو أقل.</p>
+      <p><strong>المهارات المكتسبة:</strong> المتغيرات، الحلقات، الشروط، الدوال، الإدخال.</p>
+    </li>
+    <li>
+      <h2>2. عداد عد تنازلي</h2>
+      <p>عداد يبدأ من قيمة محددة وينخفض تدريجيًا حتى الصفر.</p>
+      <p><strong>المهارات المكتسبة:</strong> التعامل مع الوقت (Timer)، تحديث النصوص، التكرار.</p>
+    </li>
+    <li>
+      <h2>3. تحريك كائن باستخدام لوحة المفاتيح</h2>
+      <p>برمجة شخصية تتحرك باتجاهات مختلفة باستخدام أزرار الأسهم.</p>
+      <p><strong>المهارات المكتسبة:</strong> التعامل مع الإدخال، تحديث الموضع، استخدام المتغيرات.</p>
+    </li>
+    <li>
+      <h2>4. لعبة "جمع العملات"</h2>
+      <p>تحريك اللاعب لجمع العملات المنتشرة في المشهد مع عداد لعدد العملات المجمعة.</p>
+      <p><strong>المهارات المكتسبة:</strong> التصادمات، تحديث واجهة المستخدم، إدارة المتغيرات.</p>
+    </li>
+    <li>
+      <h2>5. لعبة "تجنب العقبات"</h2>
+      <p>الشخصية تتحرك تلقائيًا ويجب القفز لتجنب العقبات.</p>
+      <p><strong>المهارات المكتسبة:</strong> الجاذبية والقفز، فيزياء اللعبة، استجابة الإدخال.</p>
+    </li>
+    <li>
+      <h2>6. نظام صحة اللاعب</h2>
+      <p>إضافة متغير صحة ينقص عند الاصطدام بالأعداء مع عرض شريط صحة على الشاشة.</p>
+      <p><strong>المهارات المكتسبة:</strong> المتغيرات المتقدمة، تحديث الواجهة، التعامل مع الأحداث.</p>
+    </li>
+    <li>
+      <h2>7. لعبة "أركيد بسيطة"</h2>
+      <p>تصميم لعبة بسيطة مثل الثعبان أو البينغ بونغ.</p>
+      <p><strong>المهارات المكتسبة:</strong> منطق اللعبة، التحكم بالأحداث، تحسين الأداء.</p>
+    </li>
+  </ul>
+        </section>
+        <!-- نموذج رفع ملفات -->
+    <section class="upload-section">
+    <h2>ارفع ملفك هنا</h2>
+    <h3>مهم جدا</h3>
+    
+        <ol>
+    <li>ارفع ملفك و اترك ملف نصي يحتوي على رقم هاتفك او ايميلك و سيتم الرد عليك في اقرب وقت لمارجعة اخطائك</li>
+    <li>ملاحظة: يجب أن يكون حجم الملف أقل من 5 ميجابايت.</li>
+    <li>الملفات المدعومة: 'zip', 'rar', '7z'</li>
+    <li>يرجى التأكد من أن الملف الذي ترفعه يتوافق مع هذه الشروط.</li>
+    <li>إذا كان لديك أي استفسارات، يمكنك التواصل معنا عبر البريد الإلكتروني.</li>
+    <li>نحن هنا لمساعدتك في تعلم gdS وتطوير مهاراتك.</li>
+    <li>شكراً لاستخدامك موقعنا!</p>
+    <p class="email">email: amirfizazi7@gmail.com</p>
+    </ol>
+    <form action="upload.php" method="post" enctype="multipart/form-data">
+
+        <input type="file" name="userfile" required>
+        <button type="submit">رفع الملف</button>
+    </form>
+    </section>
+
+    </main>
+    <footer style="text-align:center; padding:20px; background:#222; color:#fff;"> 
+     جميع الحقوق محفوظة © 2025
+    </footer>
+    
+</body>
+
+</html>
